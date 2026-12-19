@@ -17,7 +17,7 @@ def send_whatsapp_message():
     """
 
     # Recipient phone number - must include the country code 
-    phone_number = '+905531635504'
+    phone_number = '+90ENTER_NUMBER_HERE'
 
     # Get current date and time (day hour:minute format)
     time_stamp = time.strftime("%d %H:%M")
